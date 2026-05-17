@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>Автошкола - Вход</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+    <div class="auth-container">
+        <div class="auth-card">
+            <div class="logo">
+                <h1>Автошкола</h1>
+                <p>Вход в личный кабинет</p>
+            </div>
+            
+            <form id="loginForm">
+                <div class="input-group">
+                    <label>Логин</label>
+                    <input type="text" id="login" placeholder="Введите логин" autocomplete="username">
+                </div>
+                <div class="input-group">
+                    <label>Пароль</label>
+                    <input type="password" id="password" placeholder="Введите пароль" autocomplete="current-password">
+                </div>
+                <div id="errorMessage" class="error-message"></div>
+                <button type="submit" class="btn-primary">Войти</button>
+            </form>
+            
+            <div class="auth-links">
+                <a href="register.html">Создать аккаунт</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

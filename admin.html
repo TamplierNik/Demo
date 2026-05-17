@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>Автошкола - Админ панель</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <nav class="navbar admin-nav">
+        <div class="nav-brand">
+            <i class="fas fa-shield-alt"></i>
+            <span>Админ панель</span>
+        </div>
+        <div class="nav-links">
+            <button id="logoutBtn" class="logout-btn">Выйти</button>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="page-header">
+            <h2>Управление заявками</h2>
+        </div>
+
+        <div class="filters-card">
+            <div class="filters-row">
+                <div class="filter-group">
+                    <label>Статус</label>
+                    <select id="filterStatus">
+                        <option value="all">Все</option>
+                        <option value="Новая">Новая</option>
+                        <option value="Зачислен на теорию">Зачислен на теорию</option>
+                        <option value="Допущен к вождению">Допущен к вождению</option>
+                        <option value="Обучение завершено">Обучение завершено</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Категория</label>
+                    <select id="filterCategory">
+                        <option value="all">Все</option>
+                        <option value="B">Категория B</option>
+                        <option value="A">Категория A</option>
+                        <option value="C">Категория C</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Дата теории</label>
+                    <input type="text" id="filterDate" placeholder="ДД.ММ.ГГГГ">
+                </div>
+                <div class="filter-group">
+                    <label>&nbsp;</label>
+                    <button id="resetFiltersBtn" class="btn-secondary">Сбросить</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="adminApplicationsList" class="applications-list">
+        </div>
+
+        <div class="pagination" id="pagination"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

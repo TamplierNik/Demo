@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>Автошкола - Мои заявки</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">
+            <i class="fas fa-car"></i>
+            <span>Автошкола</span>
+        </div>
+        <div class="nav-links">
+            <a href="dashboard.html" class="active">Заявки</a>
+            <a href="application.html">Новая заявка</a>
+            <button id="logoutBtn" class="logout-btn">Выйти</button>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="slider-container">
+            <div class="slider">
+                <div class="slider-track" id="sliderTrack">
+                    <div class="slider-slide">
+                        <img src="./img/i.webp" alt="Вождение">
+                        <div class="slide-caption">Профессиональное обучение вождению</div>
+                    </div>
+                    <div class="slider-slide">
+                        <img src="./img/i (1).webp" alt="Автошкола">
+                        <div class="slide-caption">Современный автопарк</div>
+                    </div>
+                    <div class="slider-slide">
+                        <img src="./img/i (2).webp" alt="Теория">
+                        <div class="slide-caption">Качественная теоретическая подготовка</div>
+                    </div>
+                </div>
+                <button class="slider-btn prev-btn" id="prevBtn">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="slider-btn next-btn" id="nextBtn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+            <div class="slider-dots" id="sliderDots"></div>
+        </div>
+
+        <div class="page-header">
+            <h2>Мои заявки</h2>
+            <button id="refreshBtn" class="btn-secondary">Обновить</button>
+        </div>
+
+        <div id="applicationsList" class="applications-list">
+        </div>
+    </div>
+
+    <div id="reviewModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3>Оставить отзыв</h3>
+            <div id="reviewAppInfo" class="review-info"></div>
+            <textarea id="reviewText" rows="4" placeholder="Поделитесь впечатлениями об обучении и работе инструктора..."></textarea>
+            <div class="rating">
+                <span>Оценка: </span>
+                <span class="stars">
+                    <i class="far fa-star" data-rating="1"></i>
+                    <i class="far fa-star" data-rating="2"></i>
+                    <i class="far fa-star" data-rating="3"></i>
+                    <i class="far fa-star" data-rating="4"></i>
+                    <i class="far fa-star" data-rating="5"></i>
+                </span>
+            </div>
+            <button id="submitReviewBtn" class="btn-primary">Отправить отзыв</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

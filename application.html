@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>Автошкола - Новая заявка</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">
+            <span>Автошкола</span>
+        </div>
+        <div class="nav-links">
+            <a href="dashboard.html">Заявки</a>
+            <a href="application.html" class="active">Новая заявка</a>
+            <button id="logoutBtn" class="logout-btn">Выйти</button>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="form-container">
+            <h2>Новая заявка на обучение</h2>
+            
+            <form id="applicationForm">
+                <div class="form-group">
+                    <label>Категория прав</label>
+                    <select id="category" required>
+                        <option value="">Выберите категорию</option>
+                        <option value="B">B - Легковой автомобиль</option>
+                        <option value="A">A - Мотоцикл</option>
+                        <option value="C">C - Грузовой автомобиль</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Дата начала теории</label>
+                    <input type="text" id="theoryDate" placeholder="ДД.ММ.ГГГГ" required>
+                    <small>Пример: 25.12.2024</small>
+                </div>
+
+                <div class="form-group">
+                    <label>Желаемое время вождения</label>
+                    <input type="text" id="drivingTime" placeholder="ЧЧ:ММ" required>
+                    <small>Пример: 14:30</small>
+                </div>
+
+                <div class="form-group">
+                    <label>Способ оплаты</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="payment" value="cash"> Наличными
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="payment" value="online"> Онлайн
+                        </label>
+                    </div>
+                </div>
+
+                <div id="appError" class="error-message"></div>
+                <div id="appSuccess" class="success-message"></div>
+
+                <button type="submit" class="btn-primary">Отправить заявку</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
